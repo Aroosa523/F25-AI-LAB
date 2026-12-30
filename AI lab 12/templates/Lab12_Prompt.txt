@@ -1,0 +1,34 @@
+Create a Python Flask web application for my Artificial Intelligence Lab 12 assignment.
+
+Dataset: Iris Dataset
+
+Target Column: Species
+
+Machine Learning Algorithm: Logistic Regression
+
+Saved Model File: model.pkl
+
+Input Features:
+1. SepalLengthCm
+2. SepalWidthCm
+3. PetalLengthCm
+4. PetalWidthCm
+
+Requirements:
+- Use Flask to create a single-page web application.
+- Load the existing model.pkl file using joblib.
+- Do not train the model again.
+- Create four input fields for flower measurements.
+- Add a Predict button.
+- Display the predicted Iris species.
+- Validate missing and invalid inputs.
+- Display helpful error messages.
+- Use HTML and CSS for the interface.
+- Maintain the same feature order as Lab 11.
+- Include requirements.txt.
+- Provide instructions to run the application locally.
+
+Expected files:
+app.py, model.pkl, requirements.txt and templates/index.html.
+
+The application must make predictions using the saved Lab 11 model.

@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iris Flower Prediction</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2f7;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #243b53;
+        }
+
+        p {
+            text-align: center;
+            color: #52606d;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 11px;
+            margin-top: 7px;
+            border: 1px solid #bcccdc;
+            border-radius: 6px;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            margin-top: 22px;
+            background: #2463a6;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #174b80;
+        }
+
+        .result {
+            margin-top: 20px;
+            padding: 15px;
+            background: #e1f5e8;
+            color: #176b38;
+            text-align: center;
+            border-radius: 7px;
+            font-weight: bold;
+        }
+
+        .error {
+            margin-top: 20px;
+            padding: 15px;
+            background: #fde8e8;
+            color: #b42318;
+            text-align: center;
+            border-radius: 7px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Iris Flower Prediction</h1>
+
+        <p>Enter flower measurements to predict its species.</p>
+
+        <form method="POST">
+
+            <label>Sepal Length (cm)</label>
+            <input type="number" name="sepal_length"
+                    step="any" required>
+
+            <label>Sepal Width (cm)</label>
+            <input type="number" name="sepal_width"
+                    step="any"  required>
+
+            <label>Petal Length (cm)</label>
+            <input type="number" name="petal_length"
+                step="any" required>
+
+            <label>Petal Width (cm)</label>
+            <input type="number" name="petal_width"
+                step="any" required>
+
+            <button type="submit">Predict Species</button>
+
+        </form>
+
+        {% if prediction %}
+            <div class="result">
+                Predicted Species: {{ prediction }}
+            </div>
+        {% endif %}
+
+        {% if error %}
+            <div class="error">
+                {{ error }}
+            </div>
+        {% endif %}
+
+    </div>
+
+</body>
+</html>
